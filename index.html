@@ -34,6 +34,13 @@ main{position:relative}
 section{position:relative;max-width:1240px;margin:0 auto;padding:clamp(34px,3.4vw,48px) max(4vw,20px)}
 section>div{position:relative;max-width:min(60%,690px)}
 section.r>div{margin-left:auto}
+section{pointer-events:none}section>div{pointer-events:auto}
+/* The gopher. Original members know. */
+.goph{cursor:pointer}
+.pop>g{animation:peek 9s ease-in-out infinite}
+@keyframes peek{0%,52%,92%,100%{transform:translateY(78px)}58%,86%{transform:none}62%,70%{transform:rotate(-5deg)}66%,74%{transform:rotate(5deg)}}
+.cup>g{transform:translateY(120px);transition:transform .5s cubic-bezier(.2,1.6,.4,1) .15s}.cup.up>g{transform:none}
+.bob{animation:bob 4s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(5px) rotate(4deg)}}
 @media(max-width:820px){section{padding-block:0 150px}section>div,section.r>div{max-width:none;background:var(--navy);margin-inline:-20px;padding:30px 20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -204,7 +211,7 @@ footer small{font-size:15px;color:var(--mist)}
   // ---------- The hole: drawn to fit the page, tee to green ----------
   const svg = document.getElementById("hole"), main = document.querySelector("main");
   const secs = [...document.querySelectorAll("section")];
-  let flight, ball, shade, glow, L = 0, y0 = 0, y1 = 1, hops = [], raf = 0;
+  let flight, ball, shade, cup, L = 0, y0 = 0, y1 = 1, hops = [], raf = 0;
   const rnd = seed => () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const blob = (cx, cy, rx, ry, r, n = 9, w = .22) => {
     const p = Array.from({ length: n }, (_, i) => { const a = i / n * 6.283, k = 1 - w / 2 + r() * w; return [cx + Math.cos(a) * rx * k, cy + Math.sin(a) * ry * k]; });
@@ -259,6 +266,22 @@ footer small{font-size:15px;color:var(--mist)}
       o += sign(P[1][0] + W * .17, P[1][1] - 20, "Long drive") + trap(P[2][0] - W * .2, P[2][1] + 6, 62, 32, 8);
       o += water(P[3][0] + W * .17, P[3][1], 104, 46, "There goes ball one") + trap(P[4][0] - W * .17, P[4][1] - 4, 124, 40, 13, "Happens to everybody");
     }
+    // The gopher: wet fur, no manners, all teeth
+    const gopher = (awake, extra = "") => `<circle cx="-26" cy="-60" r="8" fill="#4A3529"/><circle cx="27" cy="-59" r="8" fill="#4A3529"/><circle cx="-27" cy="-60" r="4" fill="#E58E9A"/><circle cx="28" cy="-59" r="4" fill="#E58E9A"/>
+      <path d="M-36 64V-8C-37 -34 -31 -56 -19 -67L-23 -77L-10 -72L-7 -85L2 -74L10 -84L13 -71L24 -75L21 -64C33 -54 38 -32 36 -8V64Z" fill="#4A3529"/>
+      <path d="M-29 -30l-3 14M-30 4l-2 14M30 -28l3 13M31 6l2 14M-7 -66l-3 8M7 -66l3 8" stroke="#7A5A45" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+      <ellipse cx="0" cy="22" rx="22" ry="30" fill="#6B4C3A"/><path d="M-25 -30Q-22 -48 0 -47Q22 -48 25 -30Q24 -14 0 -14Q-24 -14 -25 -30Z" fill="#86654F"/>
+      <path d="M-13 -31Q0 -37 13 -31Q14 -4 0 -3Q-14 -4 -13 -31Z" fill="#2A1512"/>
+      <path d="M-9.500 -33H-.6V-9Q-.6 -6 -3.500 -6H-6.500Q-9.500 -6 -9.500 -9ZM.6 -33H9.500V-9Q9.500 -6 6.500 -6H3.500Q.6 -6 .6 -9Z" fill="#FFB02E" stroke="#B96A08" stroke-width="1.6"/>
+      <ellipse cx="0" cy="-43" rx="10" ry="7" fill="#F29AA7"/><circle cx="-3.500" cy="-42" r="1.700" fill="#8A3F4B"/><circle cx="3.500" cy="-42" r="1.700" fill="#8A3F4B"/>
+      <path d="M-20 -30l-28 -8M-20 -25l-29 2M20 -30l28 -8M20 -25l29 2" stroke="#F2E2B6" stroke-width="1.8" stroke-linecap="round"/>` +
+      (awake ? `<circle cx="-14" cy="-55" r="7.500" fill="#fff"/><circle cx="14" cy="-55" r="7.500" fill="#fff"/><circle cx="-11.500" cy="-54" r="3.600" fill="#0B2545"/><circle cx="16.500" cy="-54" r="3.600" fill="#0B2545"/>`
+        : `<path d="M-21 -54q6 6 12 0M9 -54q6 6 12 0" stroke="#F2E2B6" stroke-width="3.500" stroke-linecap="round" fill="none"/>`) + extra;
+    const paw = (x, y) => `<path d="M${x - 7} ${y}l-2 11M${x} ${y + 1}v12M${x + 7} ${y}l2 11" stroke="#fff" stroke-width="3.500" stroke-linecap="round"/><ellipse cx="${x}" cy="${y}" rx="11" ry="7.500" fill="#F29AA7"/>`;
+    const hidden = (id, x, y, rx, ry, k, cls) => `<clipPath id="c${id}"><path d="M${x - 200} ${y - 200}H${x + 200}V${y}H${x + rx}A${rx} ${ry} 0 0 1 ${x - rx} ${y}H${x - 200}Z"/></clipPath><g clip-path="url(#c${id})"><g class="goph ${cls}" data-g="${id}" transform="translate(${x} ${y + ry * .35}) scale(${k})"><g>${gopher(true, paw(-23, -2) + paw(24, -2))}</g></g></g>`;
+    const floater = (x, y, k) => `<g class="goph" data-g="pond" transform="translate(${x} ${y}) rotate(72) scale(${k})"><g class="bob"><ellipse cx="0" cy="-4" rx="54" ry="98" fill="none" stroke="#9BD0FF" stroke-width="5" opacity=".8"/><ellipse cx="-17" cy="76" rx="9" ry="13" fill="#F29AA7"/><ellipse cx="17" cy="76" rx="9" ry="13" fill="#F29AA7"/><g transform="translate(0 4)">${gopher(false, paw(-14, 14) + paw(14, 14)).replace("V64Z", "V40Q34 72 0 72Q-34 72 -36 40Z").replace("M-36 64V", "M-36 40V")}</g></g></g>`;
+    let gang = ""; if (small) gang += floater(P[3][0] + W * .17 + 22, P[3][1] + 29, .27) + hidden("sand", P[2][0] - W * .2, P[2][1] + 2, 30, 8, .5, "pop");
+    else gang += floater(P[3][0] + FW * .1 + 22, P[3][1] - 81, .4) + hidden("sand", P[2][0] - FW * .4, P[2][1] - 62, 38, 10, .62, "pop");
     // Tee box
     const T = P[0];
     o += `<rect x="${T[0] - 70}" y="${T[1] - 34}" width="140" height="68" rx="10" fill="#4FD084"/><circle cx="${T[0] - 46}" cy="${T[1]}" r="7" fill="#fff"/><circle cx="${T[0] + 46}" cy="${T[1]}" r="7" fill="#fff"/>`;
@@ -267,17 +290,19 @@ footer small{font-size:15px;color:var(--mist)}
     o += `<path d="${g}" fill="#17623F" transform="translate(${E[0]} ${E[1]}) scale(1.13) translate(${-E[0]} ${-E[1]})"/><path d="${g}" fill="#5FDB93"/><g clip-path="url(#gr)">` + Array.from({ length: 14 }, (_, i) => `<rect x="${E[0] - 420 + i * 60}" y="${E[1] - 200}" width="30" height="400" fill="#52CE86"/>`).join("") + `</g>`;
     if (!small) o += trap(E[0] - 395, E[1] + 66, 78, 40, 31) + trap(E[0] + 405, E[1] - 30, 82, 44, 17);
     const hx = E[0] + (small ? 50 : 90), hy = E[1] + 14;
-    o += `<ellipse cx="${hx}" cy="${hy}" rx="15" ry="9" fill="#071A33"/><path d="M${hx} ${hy}l64 26" stroke="#2C9C58" stroke-width="6" stroke-linecap="round"/><path d="M${hx} ${hy}V${hy - 142}" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M${hx + 2} ${hy - 142}q36 -14 62 4t56 0l-10 50q-34 12 -56 -2t-52 2z" fill="#fff"/><path d="M${hx + 2} ${hy - 106}q36 -14 58 2t52 0l-2 14q-34 12 -56 -2t-52 2z" fill="#4EA8FF"/>`;
+    const cx = small ? 25 : 34, cy = small ? 12 : 16;
+    o += `<ellipse cx="${hx + cx * .5}" cy="${hy}" rx="${cx}" ry="${cy}" fill="#071A33"/><path d="M${hx} ${hy}l64 26" stroke="#2C9C58" stroke-width="6" stroke-linecap="round"/><path d="M${hx} ${hy}V${hy - 142}" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M${hx + 2} ${hy - 142}q36 -14 62 4t56 0l-10 50q-34 12 -56 -2t-52 2z" fill="#fff"/><path d="M${hx + 2} ${hy - 106}q36 -14 58 2t52 0l-2 14q-34 12 -56 -2t-52 2z" fill="#4EA8FF"/>`;
     o += (small ? sign(E[0] - 72, E[1] + 8, "Closest to pin") : sign(E[0] - 150, E[1] - 40, "Closest to the pin"));
+    gang += hidden("cup", hx + cx * .62, hy, cx * .84, cy * .94, small ? .5 : .68, "cup");
     // Shots: tee, two or three landings, then the cup
-    const S = [T, ...P.slice(1, -1).map((p, i) => [p[0] + (small ? 0 : (i % 2 ? -FW * .12 : -FW * .16)), p[1] + (small ? 0 : 40)]), [hx - 6, hy - 6]];
+    const S = [T, ...P.slice(1, -1).map((p, i) => [p[0] + (small ? 0 : (i % 2 ? -FW * .12 : -FW * .16)), p[1] + (small ? 0 : 40)]), [hx + cx * .5, hy - 2]];
     let s = "M" + S[0]; hops = [];
     for (let i = 1; i < S.length; i++) { const a = S[i - 1], b = S[i], bow = (i % 2 ? 1 : -1) * Math.min(150, W * .1); s += `C${a[0] + bow},${a[1] + (b[1] - a[1]) * .38} ${b[0] + bow},${a[1] + (b[1] - a[1]) * .68} ${b}`; hops.push([a[1], b[1]]); }
     o += `<path d="${s}" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="5" stroke-dasharray="1 17" stroke-linecap="round"/>`;
     o += `<mask id="mk" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><path id="mkp" d="${s}" fill="none" stroke="#fff" stroke-width="16"/></mask><path d="${s}" fill="none" stroke="#fff" stroke-width="7" stroke-dasharray="1 17" stroke-linecap="round" mask="url(#mk)"/>`;
-    o += `<ellipse id="sh" rx="10" ry="7" fill="#071A33" opacity=".5"/><g id="bl"><circle r="12" fill="#fff"/><path d="M-10 6A12 12 0 0 0 11 4A14 14 0 0 1 -10 6Z" fill="#B9CBE2"/></g>`;
+    o += `<ellipse id="sh" rx="10" ry="7" fill="#071A33" opacity=".5"/><g id="bl"><circle r="12" fill="#fff"/><path d="M-10 6A12 12 0 0 0 11 4A14 14 0 0 1 -10 6Z" fill="#B9CBE2"/></g>` + gang;
     svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.innerHTML = o;
-    flight = svg.querySelector("#mkp"); ball = svg.querySelector("#bl"); shade = svg.querySelector("#sh");
+    flight = svg.querySelector("#mkp"); ball = svg.querySelector("#bl"); shade = svg.querySelector("#sh"); cup = svg.querySelector("[data-g=cup]");
     L = flight.getTotalLength(); flight.style.strokeDasharray = L; y0 = S[0][1]; y1 = S[S.length - 1][1]; move();
   };
   const move = () => {
@@ -289,9 +314,21 @@ footer small{font-size:15px;color:var(--mist)}
     const p = flight.getPointAtLength(b), h = hops.find(q => p.y <= q[1] + .5) || hops[hops.length - 1];
     const up = matchMedia("(prefers-reduced-motion:reduce)").matches ? 0 : Math.sin(Math.PI * Math.max(0, Math.min(1, (p.y - h[0]) / (h[1] - h[0]))));
     flight.style.strokeDashoffset = L - b;
+    const done = scrollY > 40 && k > .985; cup.classList.toggle("up", done); ball.style.opacity = shade.style.opacity = done ? 0 : 1;
     ball.setAttribute("transform", `translate(${p.x} ${p.y}) scale(${1 + up * .75})`);
     shade.setAttribute("transform", `translate(${p.x + 6 + up * 30} ${p.y + 7 + up * 38}) scale(${1 + up * .4})`);
   };
+  // Tap him wherever he turns up
+  const found = new Set(), lines = ["You found him.", "Him again.", "That's all three. You're a regular."];
+  svg.addEventListener("click", e => {
+    const g = e.target.closest(".goph"); if (!g) return;
+    found.add(g.dataset.g); svg.querySelector("#say")?.remove();
+    const t = lines[found.size - 1], b = g.getBoundingClientRect(), o = svg.getBoundingClientRect(), w = t.length * 9 + 36;
+    const phone = o.width <= 820 && g.dataset.g !== "cup", mid = b.left + b.width / 2 - o.left;
+    const x = Math.max(w / 2 + 8, Math.min(o.width - w / 2 - 8, phone ? mid + (mid < o.width / 2 ? 1 : -1) * (w / 2 + 34) : mid)), y = phone ? b.top - o.top + 24 : b.top - o.top - 34;
+    svg.insertAdjacentHTML("beforeend", `<g id="say"><path d="${phone ? "" : `M${mid - 9} ${y + 18}h18l-9 14z`}" fill="#fff"/><rect x="${x - w / 2}" y="${y - 22}" width="${w}" height="42" rx="9" fill="#fff"/><text x="${x}" y="${y + 6}" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="600" font-size="18" fill="#0B2545">${t}</text></g>`);
+    setTimeout(() => svg.querySelector("#say")?.remove(), 2600);
+  });
   const tick = () => { if (!raf) raf = requestAnimationFrame(move); };
   addEventListener("scroll", tick, { passive: true });
   let last = ""; const size = new ResizeObserver(() => { const k = main.clientWidth + "x" + main.clientHeight; if (k !== last) { last = k; draw(); } });
