@@ -319,7 +319,7 @@ footer small{font-size:15px;color:var(--mist)}
     shade.setAttribute("transform", `translate(${p.x + 6 + up * 30} ${p.y + 7 + up * 38}) scale(${1 + up * .4})`);
   };
   // Tap him wherever he turns up
-  const found = new Set(), lines = ["You found him.", "Him again.", "That's all three. You're a regular."];
+  const found = new Set(), lines = ["You found Guy.", "Same Guy.", "Now you know a Guy."];
   svg.addEventListener("click", e => {
     const g = e.target.closest(".goph"); if (!g) return;
     found.add(g.dataset.g); svg.querySelector("#say")?.remove();
