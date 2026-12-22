@@ -12,156 +12,152 @@
 <meta property="og:url" content="https://realestategolfnetwork.com/">
 <meta property="og:image" content="https://realestategolfnetwork.com/share.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B2545'/%3E%3Cpath d='M10 40Q26 8 46 24' fill='none' stroke='%234EA8FF' stroke-width='4' stroke-dasharray='1 8' stroke-linecap='round'/%3E%3Ccircle cx='48' cy='27' r='8' fill='%23fff'/%3E%3Crect x='10' y='48' width='44' height='5' rx='2' fill='%233DBE6E'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B2545'/%3E%3Cpath d='M8 42Q24 8 48 25Q26 14 8 42Z' fill='%234EA8FF'/%3E%3Ccircle cx='48' cy='27' r='8' fill='%23fff'/%3E%3Crect x='10' y='48' width='44' height='5' rx='2' fill='%233DBE6E'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="hero.webp" media="(min-width:761px) and (min-aspect-ratio:1/1)"><link rel="preload" as="image" href="hero-m.webp" media="(max-width:760px),(max-aspect-ratio:1/1)">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800;1,900&family=Barlow:wght@400;500;600;700&display=swap">
 <style>
-/* Ball Flight brand. The page is one golf hole, tee to green. One palette in both themes. */
-:root{color-scheme:dark;--navy:#0B2545;--deep:#071A33;--sky:#4EA8FF;--turf:#3DBE6E;--mist:#C9D9EE;--sand:#F2E2B6}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
-body{margin:0;background:var(--navy);color:#fff;font:18px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.big{font-family:"Barlow Condensed",Barlow,sans-serif;font-style:italic;font-weight:800;line-height:.95;margin:0;text-wrap:balance}
-h2{font-size:clamp(44px,5.4vw,70px);text-transform:uppercase}
-h3{font-size:28px;line-height:1.05}
-p{margin:0}a{color:#fff}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border-radius:7px;background:var(--turf);color:var(--deep);font-weight:700;font-size:19px;text-decoration:none;border:0;font-family:inherit;cursor:pointer}
-.btn:hover{background:#5BD88A}
-.txt{display:inline-flex;align-items:center;min-height:48px;font-weight:600;text-underline-offset:5px}
-:focus-visible{outline:3px solid var(--sky);outline-offset:4px}
-main{position:relative}
-#hole{position:absolute;inset:0;width:100%;height:100%;display:block}
-section{position:relative;max-width:1240px;margin:0 auto;padding:clamp(34px,3.4vw,48px) max(4vw,20px)}
-section>div{position:relative;max-width:min(60%,690px)}
-section.r>div{margin-left:auto}
-section{pointer-events:none}section>div{pointer-events:auto}
-/* The gopher. Original members know. */
-.goph{cursor:pointer}
-.pop>g{animation:peek 9s ease-in-out infinite}
-@keyframes peek{0%,52%,92%,100%{transform:translateY(78px)}58%,86%{transform:none}62%,70%{transform:rotate(-5deg)}66%,74%{transform:rotate(5deg)}}
-.cup>g{transform:translateY(120px);transition:transform .5s cubic-bezier(.2,1.6,.4,1) .15s}.cup.up>g{transform:none}
-.bob{animation:bob 4s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(5px) rotate(4deg)}}
-@media(max-width:820px){section{padding-block:0 150px}section>div,section.r>div{max-width:none;background:var(--navy);margin-inline:-20px;padding:30px 20px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+:root{--navy:#0B2545;--deep:#071A33;--sky:#4EA8FF;--pale:#A9D3FF;--turf:#3DBE6E;--mist:#C6D6EA;--pad:clamp(20px,4.6vw,76px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--deep);-webkit-text-size-adjust:100%}
+body{margin:0;font:500 19px/1.5 Barlow,system-ui,sans-serif;color:#fff;background:var(--deep);overflow-x:hidden}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}img,svg{display:block}a{color:inherit}
+h1,h2,h3,.big,summary{font-family:"Barlow Condensed",Barlow,sans-serif;font-style:italic;text-wrap:balance}
+h1,h2{font-weight:900;text-transform:uppercase;line-height:.84;letter-spacing:-.012em}
+h2{font-size:clamp(58px,8.4vw,136px)}h3{font-weight:800;font-size:clamp(28px,2.7vw,40px);line-height:1}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--sky);outline-offset:4px;border-radius:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:0 32px;background:var(--turf);color:#04150b;font-weight:700;font-size:20px;text-decoration:none;border-radius:4px;transition:background .15s}
+.btn:hover{background:#5BD98A}
+.txt{font-weight:600;text-underline-offset:6px;text-decoration-thickness:2px;min-height:44px;display:inline-flex;align-items:center}
+.cta{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}.note{color:var(--mist);font-size:17px;margin-top:12px}
+.lead{font-size:clamp(20px,1.75vw,25px);line-height:1.42;max-width:31em}
+.g{position:absolute;inset:0;pointer-events:none;mix-blend-mode:overlay;opacity:.2;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1.4 -.2'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+.bar{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px var(--pad);transition:background .25s}
+.bar.on{background:#071A33f2}
+.bar nav{display:flex;align-items:center;gap:30px}.bar nav a:not(.btn){text-decoration:none;font-weight:600;font-size:17px;min-height:44px;display:flex;align-items:center}
+.bar nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:6px}.bar .btn{min-height:46px;padding:0 20px;font-size:17px;white-space:nowrap}
+.bar .logo{width:clamp(104px,9vw,136px)}
+@media(max-width:760px){.bar .l{display:none!important}.bar{padding-block:10px}}
+
+#top{position:relative;height:100svh;min-height:640px;max-height:1200px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(100px,13svh,150px) var(--pad) clamp(28px,5svh,56px)}
+#top picture img,#top .sky{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#top .v{position:absolute;inset:0;background:linear-gradient(#071A3380,#071A3300 34%,#071A3300 56%,#071A33d9)}
+#top>*{position:relative}#top>picture,#top>.sky,#top>.v,#top>.g{position:absolute}#top>picture{inset:0}
+h1{font-size:min(13.3vw,26svh,290px)}h1 span{display:block;white-space:nowrap}
+.sky .halo{stroke:var(--sky);stroke-width:16;opacity:.5;filter:blur(9px)}.sky .core{stroke:#EAF5FF;stroke-width:4.5}
+.sky path{fill:none;stroke-linecap:round}.sky .mob{display:none}
+@media(max-width:760px){h1{font-size:min(19.4vw,13svh)}h1 i{display:block;font-style:inherit}.sky .mob{display:block}.sky .desk{display:none}#top{max-height:900px}#top .lead{font-size:18px}}
+@media (max-width:760px),(max-aspect-ratio:1/1){#top picture img,#top .sky{height:72%}#top .v{background:linear-gradient(#071A3359,#071A3300 30%,#071A3300 50%,#071A33e0 61%,#071A33 72%)}}
+
+#why{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);background:var(--deep)}
+#why .pic{position:relative;min-height:100%;background:#0c1a22 url(ball.webp) 8% 0/auto 118%;padding:clamp(80px,10vw,170px) var(--pad)}
+#why .pic h2{position:relative;font-size:clamp(66px,9.6vw,164px)}
+#why .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#071A3300 70%,var(--deep))}
+#why .pic h2{z-index:1}@media(min-width:1480px){#why .pic{background-size:100% auto;background-position:0 42%}}
+#why .t{padding:clamp(70px,10vw,170px) var(--pad) clamp(70px,8vw,130px) clamp(20px,3vw,48px);align-self:center}
+.talk{margin-top:42px}.talk li{padding:20px 0;border-top:1px solid #29486f}.talk li:last-child{border-bottom:1px solid #29486f}.talk p{color:var(--mist);margin-top:5px;max-width:30em}
+@media(max-width:900px){#why{grid-template-columns:1fr}#why .pic{height:132vw;padding:60px var(--pad);background-position:0 0}#why .pic h2{font-size:19vw}#why .pic::after{background:linear-gradient(#071A3300 80%,var(--deep))}#why .t{padding:34px var(--pad) 76px}}
+
+#mix{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--navy);align-items:stretch}
+#mix .t{padding:clamp(76px,9vw,150px) clamp(20px,3.4vw,60px) clamp(76px,9vw,150px) var(--pad);align-self:center}
+#mix .lead{margin-top:28px}.balls{position:relative;overflow:hidden;container-type:size;background:#2c4416}
+.balls div{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max(100cqw,100cqh);aspect-ratio:1}.balls img{width:100%;height:100%;object-fit:cover}
+.balls b{position:absolute;transform:translate(-50%,-100%);font:italic 800 clamp(20px,2.3vw,36px)/1 "Barlow Condensed",Barlow,sans-serif;text-shadow:0 2px 14px #0a1c06,0 0 3px #0a1c06;white-space:nowrap}
+.rules{margin-top:40px}.rules li{padding:18px 0;border-top:1px solid #34557f}.rules p{color:var(--mist);margin-top:4px}
+@media(max-width:900px){#mix{grid-template-columns:1fr}#mix .balls{order:-1;height:100vw}#mix .t{padding:48px var(--pad) 76px}}
+
+#next{position:relative;background:#26401a url(green.webp) 30% 50%/cover;padding:clamp(80px,10vw,170px) var(--pad);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:40px 60px;align-items:center;overflow:hidden}
+#next::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#071A3300 34%,#071A33b8 78%)}#next>*{position:relative}
+#next h2{font-size:clamp(84px,15vw,250px);align-self:end;opacity:.95}
+.tk{position:relative}.tick{position:relative;z-index:1;background:#fff;color:var(--navy);-webkit-mask:radial-gradient(circle 15px at 0 var(--cut),#0000 14.5px,#000 15px) 0/51% 100% no-repeat,radial-gradient(circle 15px at 100% var(--cut),#0000 14.5px,#000 15px) 100%/51% 100% no-repeat;mask:radial-gradient(circle 15px at 0 var(--cut),#0000 14.5px,#000 15px) 0/51% 100% no-repeat,radial-gradient(circle 15px at 100% var(--cut),#0000 14.5px,#000 15px) 100%/51% 100% no-repeat}
+.tick .a{padding:30px clamp(24px,3vw,38px) 26px}.tick .big{font-weight:900;text-transform:uppercase;font-size:clamp(50px,5vw,74px);line-height:.86;letter-spacing:-.01em}
+.tick .row{display:flex;justify-content:space-between;align-items:end;gap:18px}.tick .p{font-size:clamp(68px,7vw,104px);color:#137A3D}
+.tick address{font-style:normal;margin-top:16px;line-height:1.4}.tick a:not(.btn){color:#0F57A3;white-space:nowrap}
+.tick .b{border-top:2px dashed #B8C7DA;padding:24px clamp(24px,3vw,38px) 28px}.tick li{padding:6px 0;line-height:1.35}
+.tick .btn{width:100%;margin-top:18px}.tick .note{color:#41556F;text-align:center}
+@media(max-width:480px){.tick .big{font-size:10.4vw}.tick .p{font-size:17vw}}
+.peek{position:absolute;z-index:0;right:26px;top:0;width:150px;padding:0;border:0;background:none;cursor:pointer;transform:translateY(8%);transition:transform .45s cubic-bezier(.6,0,.9,.4)}
+.peek img{width:100%}.peek.up{transform:translateY(-84%);transition:transform .34s cubic-bezier(.2,1.5,.5,1)}
+.when{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 60px;margin-top:10px}.when li{background:#071A33d9;padding:22px 26px}.when h3{margin-bottom:6px}
+@media(max-width:900px){#next{grid-template-columns:1fr;background-image:url(green-m.webp);background-position:50% 0;background-size:max(100%,560px) auto;background-color:#0d2414;padding-top:70px}#next::before{background:linear-gradient(#071A3300 420px,#071A33 760px)}#next h2{margin-bottom:clamp(170px,48vw,260px)}.when{grid-template-columns:1fr}.peek{width:120px;right:18px}}
+
+#faq{background:var(--navy);padding:clamp(80px,10vw,170px) var(--pad);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:44px 70px}
+#faq h2{position:sticky;top:110px;align-self:start}
+details{border-top:1px solid #34557f}details:last-of-type{border-bottom:1px solid #34557f}
+summary{list-style:none;cursor:pointer;position:relative;padding:22px 50px 22px 0;font-weight:800;font-size:clamp(28px,2.6vw,38px);line-height:1.05}
+summary::-webkit-details-marker{display:none}summary::before,summary::after{content:"";position:absolute;right:8px;top:50%;width:22px;height:3px;background:var(--turf);transition:transform .2s}
+summary::after{transform:rotate(90deg)}details[open] summary::after{transform:none}
+details p{padding:0 50px 26px 0;color:var(--mist);max-width:36em}.ask{margin-top:28px;font-size:21px}.ask b{font-weight:600}.ask a{font-weight:600;color:var(--pale);text-underline-offset:5px;display:inline-flex;min-height:44px;align-items:center;margin-left:4px}
+@media(max-width:900px){#faq{grid-template-columns:1fr}#faq h2{position:static}}
+
+#end{position:relative;background:#06142b;overflow:hidden;min-height:min(100svh,980px);display:flex;align-items:center;padding:clamp(80px,9vw,150px) var(--pad)}
+#end .hole{position:absolute;right:0;top:50%;transform:translateY(-54%);width:min(62vw,1100px);aspect-ratio:4/5;border:0;padding:0;background:none;cursor:default;-webkit-mask:linear-gradient(90deg,#0000,#000 34%);mask:linear-gradient(90deg,#0000,#000 34%)}
+#end .hole img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#end .guy{clip-path:inset(79% 0 0 0);transition:clip-path .28s ease-in}#end .up .guy{clip-path:inset(0);transition:clip-path .42s cubic-bezier(.2,.9,.3,1)}#end .up{cursor:pointer}
+#end .t{position:relative;z-index:1}#end h2{font-size:clamp(56px,6.8vw,132px);margin-bottom:36px}#end h2 span{display:block;white-space:nowrap}
+.say{position:absolute;z-index:3;background:#fff;color:var(--navy);font:italic 800 26px/1 "Barlow Condensed",Barlow,sans-serif;padding:12px 18px;border-radius:4px;pointer-events:none;white-space:nowrap;transform:translate(-50%,-100%)}
+@media(max-width:900px){#end{display:block;padding:0 0 76px;min-height:0}#end .t{padding:0 var(--pad)}#end h2{font-size:12.6vw;margin-bottom:26px}#end .hole{position:relative;transform:none;top:0;width:100%;-webkit-mask:linear-gradient(#000 80%,#0000);mask:linear-gradient(#000 80%,#0000)}}
+
+footer{background:var(--deep);padding:30px var(--pad) 40px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 30px}
+footer a{margin-right:26px;display:inline-flex;min-height:44px;align-items:center;text-underline-offset:5px}footer small{font-size:16px;color:var(--mist)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
+<header class="bar" id="bar"><a href="#top" aria-label="Real Estate Golf Network, back to top"><svg class="logo" viewBox="0 0 290 122" aria-hidden="true"><defs><linearGradient id="tr"><stop offset="0" stop-color="#4EA8FF" stop-opacity="0"/><stop offset=".45" stop-color="#4EA8FF"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><path d="M14 52C80-6 190-10 262 33C190-1 84 6 14 52Z" fill="url(#tr)"/><circle cx="266" cy="35" r="9" fill="#fff"/><text x="12" y="112" font-family="Barlow Condensed,Barlow,sans-serif" font-style="italic" font-weight="800" font-size="96" letter-spacing="1" fill="#fff">REGN</text></svg></a>
+<nav><a class="l" href="#mix">How it works</a><a class="l" href="#next">Next event</a><a class="l" href="#faq">Questions</a><a class="btn" data-go href="https://buy.stripe.com/aFa8wI21v49U4Ld59g1sQ00">Reserve my spot</a></nav></header>
 
-<style>
-.bar{position:fixed;z-index:9;inset:0 0 auto;background:#0B2545F2;border-bottom:1px solid #24446F}
-.bar div{max-width:1240px;margin:0 auto;padding:8px max(4vw,20px);display:flex;align-items:center;gap:26px}
-.bar svg{display:block;margin-right:auto}
-.bar a{text-decoration:none;font-weight:600;font-size:17px;min-height:44px;display:flex;align-items:center}
-.bar a:not(.btn):hover{text-decoration:underline;text-underline-offset:6px}
-.bar .btn{min-height:44px;padding:0 18px;font-size:16px;white-space:nowrap}
-@media(max-width:700px){.bar .l{display:none}}
-</style>
-<header class="bar"><div>
-  <svg width="124" height="58" viewBox="0 0 300 140" role="img" aria-label="Real Estate Golf Network">
-    <path d="M22 46Q150-18 258 30" fill="none" stroke="#4EA8FF" stroke-width="4" stroke-dasharray="1 9" stroke-linecap="round"/><circle cx="264" cy="34" r="8" fill="#fff"/>
-    <text x="12" y="108" font-family="Barlow Condensed,Barlow,sans-serif" font-style="italic" font-weight="800" font-size="92" letter-spacing="1" fill="#fff">REGN</text>
-    <rect x="16" y="116" width="236" height="4" rx="2" fill="#3DBE6E"/><text x="16" y="137" font-family="Barlow,sans-serif" font-weight="600" font-size="12.5" letter-spacing="4.7" fill="#8CC6FF">REAL ESTATE GOLF NETWORK</text>
-  </svg>
-  <a class="l" href="#mix">How it works</a><a class="l" href="#next">Next event</a><a class="l" href="#faq">Questions</a>
-  <a class="btn" data-go href="https://buy.stripe.com/aFa8wI21v49U4Ld59g1sQ00">Reserve my spot</a>
-</div></header>
+<main>
+<section id="top">
+  <picture><source media="(max-width:760px),(max-aspect-ratio:1/1)" srcset="hero-m.webp"><img src="hero.webp" alt="A golf hole at dusk above the ocean" fetchpriority="high"></picture>
+  <div class="v"></div>
+  <svg class="sky" aria-hidden="true"><g></g></svg>
+  <h1><span><i>Bring</i> <i>your clubs.</i></span> <span><i>Leave</i> <i>your pitch.</i></span></h1>
+  <div class="g"></div>
+  <div><p class="lead">Golf for real estate agents. Talk shop, trade off-market opportunities and get to know people you'd actually want to do business with.</p>
+  <div class="cta" style="margin-top:22px"><a class="btn" data-go href="https://buy.stripe.com/aFa8wI21v49U4Ld59g1sQ00">Reserve my spot</a><a class="txt" href="#next">Tuesday, February 2 at Talega</a></div>
+  <p class="note" data-note>$99 per player. Registration closes Friday, January 22.</p></div>
+</section>
 
-<main id="top">
-<svg id="hole" aria-hidden="true"></svg>
-
-<style>
-#tee{padding-top:clamp(120px,12vw,164px);padding-bottom:clamp(40px,5vw,70px)}
-#tee>div{max-width:min(66vw,860px)}
-h1{font-size:clamp(64px,8vw,116px);line-height:.88;text-transform:uppercase}
-h1 span,#green h2 span{display:block}
-.lead{font-size:clamp(19px,2vw,23px);max-width:29em;margin:26px 0 28px;color:#fff}
-.cta{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
-.note{margin-top:12px;color:var(--mist);font-weight:500}
-@media(min-width:821px){h1 span{white-space:nowrap}}
-@media(max-width:820px){#tee{padding-bottom:210px}#tee>div{padding-block:0 16px;background:none;max-width:none}}
-</style>
-<section id="tee" data-side="l"><div>
-  <h1><span>Bring your clubs.</span> <span>Leave your pitch.</span></h1>
-  <p class="lead">Golf for real estate agents. Talk shop, trade off-market opportunities and get to know people you'd actually want to do business with.</p>
-  <div class="cta"><a class="btn" data-go href="https://buy.stripe.com/aFa8wI21v49U4Ld59g1sQ00">Reserve my spot</a><a class="txt" href="#next">Tuesday, February 2 at Talega</a></div>
-  <p class="note" data-note>$99 per player. Registration closes Friday, January 22.</p>
-</div></section>
-
-<style>
-.say{font-size:20px;margin-top:18px}
-.talk{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px 34px}
-.talk li{border-top:4px solid var(--turf);padding-top:12px}.talk h3{margin-bottom:4px}.talk p{color:var(--mist)}
-</style>
-<section id="why" data-side="l"><div>
-  <h2>A mixer gives you five minutes</h2>
-  <p class="say">A round gives you most of a day with people who do what you do. Here's what usually comes up.</p>
+<section id="why">
+  <div class="pic"><h2>A mixer gives you five minutes</h2><div class="g"></div></div>
+  <div class="t"><p class="lead">A round gives you most of a day with people who do what you do. Here's what usually comes up.</p>
   <ul class="talk">
     <li><h3>Off-market opportunities</h3><p>What's coming up, and who might have a buyer for it.</p></li>
     <li><h3>Wins and losses</h3><p>The deal that closed, the one that fell apart and what they'd do differently.</p></li>
     <li><h3>Advice</h3><p>Somebody in your group has probably dealt with the same thing.</p></li>
     <li><h3>Referrals</h3><p>Next time you need an agent in another area, you'll know who to call.</p></li>
-  </ul>
-</div></section>
+  </ul></div>
+</section>
 
-<style>
-.four{margin-top:24px;background:#12335D;border-radius:12px;padding:20px 12px 18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;text-align:center}
-.four svg{width:min(100%,92px);display:block;margin:0 auto 8px}.four b{font-weight:600;font-size:clamp(14px,1.4vw,17px);line-height:1.2;display:block}
-.rules{margin:26px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,195px),1fr));gap:18px 28px}
-.rules li{border-top:1px solid #3A5D8C;padding-top:12px}.rules h3{margin-bottom:4px;font-size:26px}.rules p{color:var(--mist)}
-@media(min-width:821px){#mix{padding-bottom:clamp(150px,15vw,210px)}}
-</style>
-<section id="mix" data-side="l"><div>
-  <h2>We pick your foursome</h2>
-  <p class="say">It's a random draw. Then we try to balance the groups by typical score, so each team has a shot.</p>
-  <div class="four"><div><svg viewBox="0 0 92 104" aria-hidden="true"><path d="M34 84h24l-9 8-1 12h-4l-1-12z" fill="#F2E2B6"/><circle cx="46" cy="46" r="42" fill="#3DBE6E"/><g fill="#2A9A57"><circle cx="30" cy="24" r="3.2"/><circle cx="46" cy="20" r="3.2"/><circle cx="62" cy="24" r="3.2"/><circle cx="22" cy="38" r="3.2"/><circle cx="38" cy="35" r="3.2"/><circle cx="54" cy="35" r="3.2"/><circle cx="70" cy="38" r="3.2"/><circle cx="30" cy="51" r="3.2"/><circle cx="46" cy="50" r="3.2"/><circle cx="62" cy="51" r="3.2"/><circle cx="24" cy="64" r="3.2"/><circle cx="38" cy="66" r="3.2"/><circle cx="54" cy="66" r="3.2"/><circle cx="68" cy="64" r="3.2"/><circle cx="46" cy="78" r="3.2"/></g></svg><b>You</b></div><div><svg viewBox="0 0 92 104" aria-hidden="true"><path d="M34 84h24l-9 8-1 12h-4l-1-12z" fill="#F2E2B6"/><circle cx="46" cy="46" r="42" fill="#8CC6FF"/><g fill="#5FA9EC"><circle cx="30" cy="24" r="3.2"/><circle cx="46" cy="20" r="3.2"/><circle cx="62" cy="24" r="3.2"/><circle cx="22" cy="38" r="3.2"/><circle cx="38" cy="35" r="3.2"/><circle cx="54" cy="35" r="3.2"/><circle cx="70" cy="38" r="3.2"/><circle cx="30" cy="51" r="3.2"/><circle cx="46" cy="50" r="3.2"/><circle cx="62" cy="51" r="3.2"/><circle cx="24" cy="64" r="3.2"/><circle cx="38" cy="66" r="3.2"/><circle cx="54" cy="66" r="3.2"/><circle cx="68" cy="64" r="3.2"/><circle cx="46" cy="78" r="3.2"/></g></svg><b>Your friend</b></div><div><svg viewBox="0 0 92 104" aria-hidden="true"><path d="M34 84h24l-9 8-1 12h-4l-1-12z" fill="#F2E2B6"/><circle cx="46" cy="46" r="42" fill="#fff"/><g fill="#C9D6E8"><circle cx="30" cy="24" r="3.2"/><circle cx="46" cy="20" r="3.2"/><circle cx="62" cy="24" r="3.2"/><circle cx="22" cy="38" r="3.2"/><circle cx="38" cy="35" r="3.2"/><circle cx="54" cy="35" r="3.2"/><circle cx="70" cy="38" r="3.2"/><circle cx="30" cy="51" r="3.2"/><circle cx="46" cy="50" r="3.2"/><circle cx="62" cy="51" r="3.2"/><circle cx="24" cy="64" r="3.2"/><circle cx="38" cy="66" r="3.2"/><circle cx="54" cy="66" r="3.2"/><circle cx="68" cy="64" r="3.2"/><circle cx="46" cy="78" r="3.2"/></g></svg><b>Someone new</b></div><div><svg viewBox="0 0 92 104" aria-hidden="true"><path d="M34 84h24l-9 8-1 12h-4l-1-12z" fill="#F2E2B6"/><circle cx="46" cy="46" r="42" fill="#fff"/><g fill="#C9D6E8"><circle cx="30" cy="24" r="3.2"/><circle cx="46" cy="20" r="3.2"/><circle cx="62" cy="24" r="3.2"/><circle cx="22" cy="38" r="3.2"/><circle cx="38" cy="35" r="3.2"/><circle cx="54" cy="35" r="3.2"/><circle cx="70" cy="38" r="3.2"/><circle cx="30" cy="51" r="3.2"/><circle cx="46" cy="50" r="3.2"/><circle cx="62" cy="51" r="3.2"/><circle cx="24" cy="64" r="3.2"/><circle cx="38" cy="66" r="3.2"/><circle cx="54" cy="66" r="3.2"/><circle cx="68" cy="64" r="3.2"/><circle cx="46" cy="78" r="3.2"/></g></svg><b>Someone new</b></div></div>
+<section id="mix">
+  <div class="t"><h2>We pick your foursome</h2>
+  <p class="lead">It's a random draw. Then we try to balance the groups by typical score, so each team has a shot.</p>
   <ul class="rules">
     <li><h3>Bring a friend</h3><p>You can request one playing partner.</p></li>
     <li><h3>Two best scores count</h3><p>On each hole. Everyone has to count at least four times.</p></li>
     <li><h3>Double par is the max</h3><p>One ugly hole won't sink you.</p></li>
-  </ul>
-</div></section>
+  </ul></div>
+  <div class="balls"><div><img src="four.webp" alt="Four golf balls on the grass, each marked differently" loading="lazy"><b style="left:21%;top:30%">You</b><b style="left:51.7%;top:17.5%">Your friend</b><b style="left:76%;top:46%">Someone new</b><b style="left:36%;top:55.5%">Someone new</b></div></div>
+</section>
 
-<style>
-.card{margin-top:28px;background:#fff;color:var(--navy);border-radius:12px;overflow:hidden}
-.card .a{padding:26px clamp(20px,3vw,30px) 22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-items:start}
-.card .big{font-size:clamp(38px,4.6vw,54px);text-transform:uppercase}
-.card .p{font-size:clamp(58px,7vw,84px);line-height:.8;color:#177A42}
-.card address{margin-top:10px;font-style:normal;font-weight:500;grid-column:1/-1}.card address a{color:#1259A8;white-space:nowrap}
-.card .b{background:#EAF1FA;padding:20px clamp(20px,3vw,30px) 26px}
-.card ul{list-style:none;margin:0 0 18px;padding:0}.card li{padding:7px 0 7px 30px;position:relative;font-weight:500}
-.card li::before{content:"";position:absolute;left:3px;top:14px;width:13px;height:13px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px var(--turf)}
-.card .btn{width:100%}.card .note{color:#3B4F6B;text-align:center}
-@media(min-width:821px){#next{padding-top:0}}
-.when{list-style:none;margin:20px 0 0;padding:0}
-.when li{display:grid;grid-template-columns:8.4em minmax(0,1fr);gap:16px;padding:15px 0;border-top:1px solid #2B4C78}
-.when b{white-space:nowrap;font:italic 800 26px/1.05 "Barlow Condensed",Barlow,sans-serif}
-</style>
-<section class="r" id="next" data-side="r"><div>
+<section id="next">
   <h2>Next up: Talega</h2>
-  <div class="card">
-    <div class="a"><div class="big">Tuesday, February 2</div><div class="big p">$99</div>
+  <div class="tk"><button class="peek" aria-label="A gopher" tabindex="-1"><img src="peek.webp" alt="" loading="lazy"></button>
+  <div class="tick">
+    <div class="a"><div class="row"><div class="big">Tuesday, <span style="white-space:nowrap">February 2</span></div><div class="big p">$99</div></div>
       <address>Talega Golf Club, 990 Avenida Talega, San Clemente, CA 92673. <a href="https://www.google.com/maps/search/?api=1&query=Talega+Golf+Club+990+Avenida+Talega+San+Clemente+CA+92673">Get directions</a></address></div>
     <div class="b"><ul>
       <li>18 holes and your cart</li><li>A drink ticket for after the round</li><li>Prizes for closest to the pin and for men's and women's long drive</li><li>Tee times starting around 10:00 (that's what we're aiming for)</li></ul>
       <a class="btn" data-go href="https://buy.stripe.com/aFa8wI21v49U4Ld59g1sQ00">Reserve my spot</a><p class="note" data-note>$99 per player. Registration closes Friday, January 22.</p></div>
-  </div>
+  </div></div>
   <ul class="when">
-    <li><b>Through Jan 22</b><span>Register and pay to hold your spot. You can cancel for a full refund, too.</span></li>
-    <li><b>After that</b><span>We give the course our final numbers, so there are no refunds. You can still hand your spot to another agent.</span></li>
+    <li><h3>Through January 22</h3><p>Register and pay to hold your spot. You can cancel for a full refund, too.</p></li>
+    <li><h3>After that</h3><p>We give the course our final numbers, so there are no refunds. You can still hand your spot to another agent.</p></li>
   </ul>
-</div></section>
+</section>
 
-<style>
-#faq h2{margin-bottom:22px}
-details{border-top:1px solid #2B4C78}details:last-of-type{border-bottom:1px solid #2B4C78}
-summary{list-style:none;cursor:pointer;padding:18px 44px 18px 0;position:relative;font:italic 800 27px/1.05 "Barlow Condensed",Barlow,sans-serif}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:6px;top:13px;font:500 32px/1 Barlow,sans-serif;color:var(--turf)}details[open] summary::after{content:"–"}
-.ask{margin-top:22px;font-size:20px}.ask b{font-weight:600}.ask a{display:inline-flex;min-height:44px;align-items:center;margin-left:4px;font-weight:600;color:#8CC6FF;text-underline-offset:5px}
-details p{padding:0 30px 20px 0;color:var(--mist)}
-</style>
-<section class="r" id="faq" data-side="r"><div>
-  <h2>Golf is hard. This isn't.</h2>
+<section id="faq"><h2>Golf is hard. This isn't.</h2><div>
   <details open><summary>Who can play?</summary><p>Active, licensed real estate agents.</p></details>
   <details><summary>What if I'm not very good?</summary><p>You'll be fine. It's a team format, we try to balance the groups, and your worst holes usually won't count. Heck, we even had someone come out once who had never held a golf club. True story.</p></details>
   <details><summary>Do I need a handicap?</summary><p>No. When you register we ask for your usual score, and a guess is fine.</p></details>
@@ -171,28 +167,14 @@ details p{padding:0 30px 20px 0;color:var(--mist)}
   <p class="ask"><b>Got a question?</b> <a href="mailto:hello@realestategolfnetwork.com">Shoot us an email</a></p>
 </div></section>
 
-<style>
-#green{text-align:center;padding-top:clamp(60px,7vw,100px);padding-bottom:clamp(300px,28vw,390px)}
-#green>div{max-width:900px;margin-inline:auto}
-#green h2{font-size:clamp(44px,9vw,124px);line-height:.88}#green h2 span{white-space:nowrap}
-#green .dock{display:inline-block;background:var(--navy);border-radius:12px;padding:22px clamp(20px,4vw,34px) 18px;margin-top:30px}
-#green .cta{justify-content:center}
-@media(max-width:820px){#green>div{background:none}}
-</style>
-<section id="green" data-side="c"><div>
-  <h2><span>We work hard.</span> <span>We network hard.</span> <span>Golf is hard.</span></h2>
-  <div class="dock"><div class="cta"><a class="btn" data-go href="https://buy.stripe.com/aFa8wI21v49U4Ld59g1sQ00">Reserve my spot</a><a class="txt" href="https://www.facebook.com/groups/realestategolf">Join the Facebook group</a></div>
+<section id="end">
+  <button class="hole" aria-label="A golf hole" tabindex="-1"><img src="cup.webp" alt="" loading="lazy"><img class="guy" src="guy.webp" alt="" loading="lazy"></button>
+  <div class="t"><h2><span>We work hard.</span> <span>We network hard.</span> <span>Golf is hard.</span></h2>
+  <div class="cta"><a class="btn" data-go href="https://buy.stripe.com/aFa8wI21v49U4Ld59g1sQ00">Reserve my spot</a><a class="txt" href="https://www.facebook.com/groups/realestategolf">Join the Facebook group</a></div>
   <p class="note" data-note>$99 per player. Registration closes Friday, January 22.</p></div>
-</div></section>
+</section>
 </main>
-
-<style>
-footer{background:var(--deep);border-top:10px solid var(--turf)}
-footer div{max-width:1240px;margin:0 auto;padding:34px max(4vw,20px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 30px}
-footer a{margin-right:24px;display:inline-flex;min-height:44px;align-items:center;text-underline-offset:5px}
-footer small{font-size:15px;color:var(--mist)}
-</style>
-<footer><div><span><a href="https://www.facebook.com/groups/realestategolf">Facebook group</a><a href="https://www.instagram.com/realestategolfnetwork/">Instagram</a><a href="mailto:hello@realestategolfnetwork.com">hello@realestategolfnetwork.com</a></span><small>Real Estate Golf Network</small></div></footer>
+<footer><span><a href="https://www.facebook.com/groups/realestategolf">Facebook group</a><a href="https://www.instagram.com/realestategolfnetwork/">Instagram</a><a href="mailto:hello@realestategolfnetwork.com">hello@realestategolfnetwork.com</a></span><small>Real Estate Golf Network</small></footer>
 
 <script>
 {
@@ -210,131 +192,48 @@ footer small{font-size:15px;color:var(--mist)}
   document.querySelectorAll("[data-go]").forEach(a => { a.textContent = label; a.href = href; });
   document.querySelectorAll("[data-note]").forEach(n => n.textContent = note);
 
-  // ---------- The hole: drawn to fit the page, tee to green ----------
-  const svg = document.getElementById("hole"), main = document.querySelector("main");
-  const secs = [...document.querySelectorAll("section")];
-  let flight, ball, shade, cup, L = 0, y0 = 0, y1 = 1, hops = [], raf = 0;
-  const rnd = seed => () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  const blob = (cx, cy, rx, ry, r, n = 9, w = .22) => {
-    const p = Array.from({ length: n }, (_, i) => { const a = i / n * 6.283, k = 1 - w / 2 + r() * w; return [cx + Math.cos(a) * rx * k, cy + Math.sin(a) * ry * k]; });
-    const m = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], s = m(p[n - 1], p[0]);
-    return "M" + s + p.map((q, i) => "Q" + q + " " + m(q, p[(i + 1) % n])).join("") + "Z";
+  const still = matchMedia("(prefers-reduced-motion:reduce)").matches, $ = q => document.querySelector(q);
+  addEventListener("scroll", () => $("#bar").classList.toggle("on", scrollY > innerHeight * .7), { passive: true });
+
+  // ---------- Shot tracer: from the tee to the flag in the photo ----------
+  const sky = $(".sky"), g = sky.firstElementChild;
+  let hit = 0;
+  const paint = k => {
+    const m = matchMedia("(max-width:760px),(max-aspect-ratio:1/1)").matches, [w, h] = m ? [1200, 1500] : [1600, 900];
+    sky.setAttribute("viewBox", `0 0 ${w} ${h}`); sky.setAttribute("preserveAspectRatio", "xMidYMid slice");
+    // start at the tee, land at the flag; the apex is where the two curves meet
+    const d = m ? "M196 1290C330 860 500 420 640 420C770 420 800 760 806 1010" : "M262 742C420 420 610 176 840 176C1040 176 1170 360 1226 532";
+    g.innerHTML = `<defs><linearGradient id="fg" x1="0" x2="0" y1="${m ? 1300 : 640}" y2="${m ? 1100 : 500}" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient><mask id="fm" maskUnits="userSpaceOnUse" x="0" y="0" width="${w}" height="${h}"><rect width="${m ? 640 : 840}" height="${h}" fill="url(#fg)"/><rect x="${m ? 640 : 840}" width="${w}" height="${h}" fill="#fff"/></mask></defs><g mask="url(#fm)"><path class="halo" d="${d}" pathLength="1"/><path class="core" d="${d}" pathLength="1"/><circle r="${m ? 11 : 9}" fill="#fff"/></g>`;
+    const [halo, core, dot] = g.lastElementChild.children, len = core.getTotalLength();
+    const set = t => {
+      for (const p of [halo, core]) { p.style.strokeDasharray = `${t} 1.1`; }
+      const q = core.getPointAtLength(len * t); dot.setAttribute("cx", q.x); dot.setAttribute("cy", q.y); dot.style.opacity = t > .985 ? 0 : 1;
+    };
+    cancelAnimationFrame(hit);
+    if (still || k) return set(1);
+    const t0 = performance.now() + 500, run = n => { const x = Math.min(1, Math.max(0, (n - t0) / 2300)); set(Math.max(.001, 1 - Math.pow(1 - x, 1.9))); if (x < 1) hit = requestAnimationFrame(run); };
+    set(.001); hit = requestAnimationFrame(run);
   };
-  const draw = () => {
-    const W = main.clientWidth, H = main.scrollHeight, small = W <= 820, r = rnd(77), top = main.getBoundingClientRect().top;
-    const box = e => { const b = e.getBoundingClientRect(); return { l: b.left, r: b.right, t: b.top - top, b: b.bottom - top }; };
-    const text = secs.map(s => box(s.firstElementChild)), full = secs.map(box);
-    const FW = small ? W * .5 : Math.min(300, W * .235);
-    // Waypoints: beside the text on wide screens, in the gaps between panels on phones.
-    const P = secs.map((s, i) => {
-      const side = s.dataset.side;
-      if (side === "c") return [W / 2, full[i].b - (small ? 130 : 185)];
-      if (small) return [W * (i % 2 ? .34 : .64), full[i].b - 76];
-      if (i === 0) return [W * .845, Math.min(full[i].b - 150, 440)];
-      return [side === "l" ? W * (i % 2 ? .815 : .85) : W * (i % 2 ? .17 : .2), (full[i].t + full[i].b) / 2];
-    });
-    const E = P[P.length - 1];
-    const Q = small ? P : P.flatMap((p, i) => i === 0 ? [p] : i === P.length - 1 ? [p] : (h => [[p[0], text[i].t + h * .32], [p[0], text[i].b - h * .2]])(text[i].b - text[i].t));
-    let d = "M" + Q[0]; for (let i = 1; i < Q.length; i++) { const a = Q[i - 1], b = Q[i], m = (b[1] - a[1]) * .46; d += `C${a[0]},${a[1] + m} ${b[0]},${b[1] - m} ${b}`; }
-    let o = `<defs><clipPath id="gr"><path d="${blob(E[0], E[1], small ? W * .44 : 330, small ? 96 : 140, rnd(5), 11, .16)}"/></clipPath></defs>`;
-    o += `<path d="${d}" fill="none" stroke="#0F3B52" stroke-width="${FW + (small ? 90 : 170)}" stroke-linecap="round"/>`;
-    o += `<path d="${d}" fill="none" stroke="#17623F" stroke-width="${FW + 46}" stroke-linecap="round"/>`;
-    o += `<path d="${d}" fill="none" stroke="#2A9A57" stroke-width="${FW}" stroke-linecap="round"/>`;
-    o += `<path d="${d}" fill="none" stroke="#33A962" stroke-width="${FW}" stroke-dasharray="58 58"/>`;
-    // Trees, kept off the words
-    const probe = document.createElementNS("http://www.w3.org/2000/svg", "path"); probe.setAttribute("d", d);
-    const PL = probe.getTotalLength(); let trees = "";
-    const line = Array.from({ length: 220 }, (_, i) => probe.getPointAtLength(i / 219 * PL));
-    for (let i = 0; i < PL / (small ? 60 : 20); i++) {
-      const q = probe.getPointAtLength(r() * PL), off = FW / 2 + 40 + r() * (small ? 60 : 150), x = q.x + (r() < .5 ? -off : off), y = q.y + (r() - .5) * 60, s = 15 + r() * 17;
-      if (x < -20 || x > W + 20 || y > H - 20 || Math.hypot(x - E[0], (y - E[1]) * 1.8) < (small ? 210 : 400)) continue;
-      if (text.some(t => x > t.l - s - 14 && x < t.r + s + 14 && y > t.t - s - 14 && y < t.b + s + 14)) continue;
-      if (line.some(l => Math.hypot(l.x - x, l.y - y) < FW / 2 + s + 8)) continue;
-      trees += `<circle cx="${x + s * .5}" cy="${y + s * .55}" r="${s}" fill="#071A33" opacity=".45"/><circle cx="${x}" cy="${y}" r="${s}" fill="#14573B"/><circle cx="${x - s * .22}" cy="${y - s * .25}" r="${s * .62}" fill="#1E7A4C"/>`;
-    }
-    o += trees;
-    const label = (x, y, t, c = "#0B2545", z = 21) => `<text x="${x}" y="${y}" text-anchor="middle" font-family="Barlow Condensed,Barlow,sans-serif" font-style="italic" font-weight="800" font-size="${z}" fill="${c}">${t}</text>`;
-    const trap = (x, y, rx, ry, k, t) => { const a = blob(x, y, rx, ry, rnd(k)); return `<path d="${a}" fill="#C9B478" transform="translate(0 -5)"/><path d="${a}" fill="#F2E2B6"/>` + (t ? label(x, y + 7, t) : ""); };
-    const sign = (x, y, t) => { const w = t.length * 10.5 + 34; return `<path d="M${x} ${y}v62" stroke="#0B2545" stroke-width="6" stroke-linecap="round"/><rect x="${x - w / 2}" y="${y - 24}" width="${w}" height="44" rx="7" fill="#fff"/>` + label(x, y + 6, t, "#0B2545", 24); };
-    const water = (x, y, rx, ry, t) => { const d = blob(x, y, rx, ry, rnd(21), 10, .2); return `<path d="${d}" fill="#0E4C86" transform="translate(0 -6)"/><path d="${d}" fill="#2F8BE0"/><path d="M${x - 50},${y - ry * .5}q22,-10 44,0t44,0M${x - 20},${y + ry * .52}q18,-8 36,0t36,0" fill="none" stroke="#9BD0FF" stroke-width="4" stroke-linecap="round"/>` + label(x, y + 7, t, "#fff"); };
-    if (!small) {
-      const [, a, b, c, f] = P;
-      o += sign(a[0] + FW * .2, a[1] + 40, "Long drive");
-      o += trap(b[0] - FW * .4, b[1] - 60, 74, 40, 8) + trap(b[0] + FW * .36, b[1] + 70, 66, 38, 3);
-      o += water(c[0] + FW * .1, c[1] - 120, 130, 72, "There goes ball one");
-      o += trap(f[0] + FW * .22, f[1] - 10, 112, 50, 13, "Happens to everybody");
-    }
-    if (small) {
-      o += sign(P[1][0] + W * .17, P[1][1] - 20, "Long drive") + trap(P[2][0] - W * .2, P[2][1] + 6, 62, 32, 8);
-      o += water(P[3][0] + W * .17, P[3][1], 104, 46, "There goes ball one") + trap(P[4][0] - W * .17, P[4][1] - 4, 124, 40, 13, "Happens to everybody");
-    }
-    // The gopher: wet fur, no manners, all teeth
-    const gopher = (awake, extra = "") => `<circle cx="-26" cy="-60" r="8" fill="#4A3529"/><circle cx="27" cy="-59" r="8" fill="#4A3529"/><circle cx="-27" cy="-60" r="4" fill="#E58E9A"/><circle cx="28" cy="-59" r="4" fill="#E58E9A"/>
-      <path d="M-36 64V-8C-37 -34 -31 -56 -19 -67L-23 -77L-10 -72L-7 -85L2 -74L10 -84L13 -71L24 -75L21 -64C33 -54 38 -32 36 -8V64Z" fill="#4A3529"/>
-      <path d="M-29 -30l-3 14M-30 4l-2 14M30 -28l3 13M31 6l2 14M-7 -66l-3 8M7 -66l3 8" stroke="#7A5A45" stroke-width="3.5" stroke-linecap="round" fill="none"/>
-      <ellipse cx="0" cy="22" rx="22" ry="30" fill="#6B4C3A"/><path d="M-25 -30Q-22 -48 0 -47Q22 -48 25 -30Q24 -14 0 -14Q-24 -14 -25 -30Z" fill="#86654F"/>
-      <path d="M-13 -31Q0 -37 13 -31Q14 -4 0 -3Q-14 -4 -13 -31Z" fill="#2A1512"/>
-      <path d="M-9.500 -33H-.6V-9Q-.6 -6 -3.500 -6H-6.500Q-9.500 -6 -9.500 -9ZM.6 -33H9.500V-9Q9.500 -6 6.500 -6H3.500Q.6 -6 .6 -9Z" fill="#FFB02E" stroke="#B96A08" stroke-width="1.6"/>
-      <ellipse cx="0" cy="-43" rx="10" ry="7" fill="#F29AA7"/><circle cx="-3.500" cy="-42" r="1.700" fill="#8A3F4B"/><circle cx="3.500" cy="-42" r="1.700" fill="#8A3F4B"/>
-      <path d="M-20 -30l-28 -8M-20 -25l-29 2M20 -30l28 -8M20 -25l29 2" stroke="#F2E2B6" stroke-width="1.8" stroke-linecap="round"/>` +
-      (awake ? `<circle cx="-14" cy="-55" r="7.500" fill="#fff"/><circle cx="14" cy="-55" r="7.500" fill="#fff"/><circle cx="-11.500" cy="-54" r="3.600" fill="#0B2545"/><circle cx="16.500" cy="-54" r="3.600" fill="#0B2545"/>`
-        : `<path d="M-21 -54q6 6 12 0M9 -54q6 6 12 0" stroke="#F2E2B6" stroke-width="3.500" stroke-linecap="round" fill="none"/>`) + extra;
-    const paw = (x, y) => `<path d="M${x - 7} ${y}l-2 11M${x} ${y + 1}v12M${x + 7} ${y}l2 11" stroke="#fff" stroke-width="3.500" stroke-linecap="round"/><ellipse cx="${x}" cy="${y}" rx="11" ry="7.500" fill="#F29AA7"/>`;
-    const hidden = (id, x, y, rx, ry, k, cls) => `<clipPath id="c${id}"><path d="M${x - 200} ${y - 200}H${x + 200}V${y}H${x + rx}A${rx} ${ry} 0 0 1 ${x - rx} ${y}H${x - 200}Z"/></clipPath><g clip-path="url(#c${id})"><g class="goph ${cls}" data-g="${id}" transform="translate(${x} ${y + ry * .35}) scale(${k})"><g>${gopher(true, paw(-23, -2) + paw(24, -2))}</g></g></g>`;
-    const floater = (x, y, k) => `<g class="goph" data-g="pond" transform="translate(${x} ${y}) rotate(72) scale(${k})"><g class="bob"><ellipse cx="0" cy="-4" rx="54" ry="98" fill="none" stroke="#9BD0FF" stroke-width="5" opacity=".8"/><ellipse cx="-17" cy="76" rx="9" ry="13" fill="#F29AA7"/><ellipse cx="17" cy="76" rx="9" ry="13" fill="#F29AA7"/><g transform="translate(0 4)">${gopher(false, paw(-14, 14) + paw(14, 14)).replace("V64Z", "V40Q34 72 0 72Q-34 72 -36 40Z").replace("M-36 64V", "M-36 40V")}</g></g></g>`;
-    let gang = ""; if (small) gang += floater(P[3][0] + W * .17 + 22, P[3][1] + 29, .27) + hidden("sand", P[2][0] - W * .2, P[2][1] + 2, 30, 8, .5, "pop");
-    else gang += floater(P[3][0] + FW * .1 + 22, P[3][1] - 81, .4) + hidden("sand", P[2][0] - FW * .4, P[2][1] - 62, 38, 10, .62, "pop");
-    // Tee box
-    const T = P[0];
-    o += `<rect x="${T[0] - 70}" y="${T[1] - 34}" width="140" height="68" rx="10" fill="#4FD084"/><circle cx="${T[0] - 46}" cy="${T[1]}" r="7" fill="#fff"/><circle cx="${T[0] + 46}" cy="${T[1]}" r="7" fill="#fff"/>`;
-    // Green
-    const g = blob(E[0], E[1], small ? W * .44 : 330, small ? 96 : 140, rnd(5), 11, .16);
-    o += `<path d="${g}" fill="#17623F" transform="translate(${E[0]} ${E[1]}) scale(1.13) translate(${-E[0]} ${-E[1]})"/><path d="${g}" fill="#5FDB93"/><g clip-path="url(#gr)">` + Array.from({ length: 14 }, (_, i) => `<rect x="${E[0] - 420 + i * 60}" y="${E[1] - 200}" width="30" height="400" fill="#52CE86"/>`).join("") + `</g>`;
-    if (!small) o += trap(E[0] - 395, E[1] + 66, 78, 40, 31) + trap(E[0] + 405, E[1] - 30, 82, 44, 17);
-    const hx = E[0] + (small ? 50 : 90), hy = E[1] + 14;
-    const cx = small ? 25 : 34, cy = small ? 12 : 16;
-    o += `<ellipse cx="${hx + cx * .5}" cy="${hy}" rx="${cx}" ry="${cy}" fill="#071A33"/><path d="M${hx} ${hy}l64 26" stroke="#2C9C58" stroke-width="6" stroke-linecap="round"/><path d="M${hx} ${hy}V${hy - 142}" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M${hx + 2} ${hy - 142}q36 -14 62 4t56 0l-10 50q-34 12 -56 -2t-52 2z" fill="#fff"/><path d="M${hx + 2} ${hy - 106}q36 -14 58 2t52 0l-2 14q-34 12 -56 -2t-52 2z" fill="#4EA8FF"/>`;
-    o += (small ? sign(E[0] - 72, E[1] + 8, "Closest to pin") : sign(E[0] - 150, E[1] - 40, "Closest to the pin"));
-    gang += hidden("cup", hx + cx * .62, hy, cx * .84, cy * .94, small ? .5 : .68, "cup");
-    // Shots: tee, two or three landings, then the cup
-    const S = [T, ...P.slice(1, -1).map((p, i) => [p[0] + (small ? 0 : (i % 2 ? -FW * .12 : -FW * .16)), p[1] + (small ? 0 : 40)]), [hx + cx * .5, hy - 2]];
-    let s = "M" + S[0]; hops = [];
-    for (let i = 1; i < S.length; i++) { const a = S[i - 1], b = S[i], bow = (i % 2 ? 1 : -1) * Math.min(150, W * .1); s += `C${a[0] + bow},${a[1] + (b[1] - a[1]) * .38} ${b[0] + bow},${a[1] + (b[1] - a[1]) * .68} ${b}`; hops.push([a[1], b[1]]); }
-    o += `<path d="${s}" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="5" stroke-dasharray="1 17" stroke-linecap="round"/>`;
-    o += `<mask id="mk" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><path id="mkp" d="${s}" fill="none" stroke="#fff" stroke-width="16"/></mask><path d="${s}" fill="none" stroke="#fff" stroke-width="7" stroke-dasharray="1 17" stroke-linecap="round" mask="url(#mk)"/>`;
-    o += `<ellipse id="sh" rx="10" ry="7" fill="#071A33" opacity=".5"/><g id="bl"><circle r="12" fill="#fff"/><path d="M-10 6A12 12 0 0 0 11 4A14 14 0 0 1 -10 6Z" fill="#B9CBE2"/></g>` + gang;
-    svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.innerHTML = o;
-    flight = svg.querySelector("#mkp"); ball = svg.querySelector("#bl"); shade = svg.querySelector("#sh"); cup = svg.querySelector("[data-g=cup]");
-    L = flight.getTotalLength(); flight.style.strokeDasharray = L; y0 = S[0][1]; y1 = S[S.length - 1][1]; move();
+  paint(); let wide = innerWidth; addEventListener("resize", () => { if (innerWidth !== wide) { wide = innerWidth; paint(true); } });
+
+  // ---------- The ticket's punched notches sit on the dashed line ----------
+  const tick = $(".tick"), cut = () => tick.style.setProperty("--cut", tick.querySelector(".b").offsetTop + 1 + "px");
+  cut(); new ResizeObserver(cut).observe(tick);
+
+  // ---------- Original members know ----------
+  const lines = ["You found Guy.", "Same Guy.", "Now you know a Guy."]; let n = 0;
+  const speak = (el, x, y) => {
+    document.querySelectorAll(".say").forEach(s => s.remove());
+    const s = Object.assign(document.createElement("div"), { className: "say", textContent: lines[Math.min(n++, 2)] }); s.setAttribute("role", "status");
+    s.style.left = x; s.style.top = y; el.append(s); setTimeout(() => s.remove(), 2200);
   };
-  const move = () => {
-    raf = 0; if (!flight) return;
-    const max = document.documentElement.scrollHeight - innerHeight, k = Math.min(1, scrollY / Math.max(1, max - 60));
-    // Ball sits lower in the window as you go, and drops in the cup at the bottom.
-    const want = Math.max(y0, Math.min(y1, k > .985 ? y1 : Math.min(scrollY + innerHeight * .62, y0 + scrollY * 1.8)));
-    let a = 0, b = L; for (let i = 0; i < 18; i++) { const m = (a + b) / 2; flight.getPointAtLength(m).y < want ? a = m : b = m; }
-    const p = flight.getPointAtLength(b), h = hops.find(q => p.y <= q[1] + .5) || hops[hops.length - 1];
-    const up = matchMedia("(prefers-reduced-motion:reduce)").matches ? 0 : Math.sin(Math.PI * Math.max(0, Math.min(1, (p.y - h[0]) / (h[1] - h[0]))));
-    flight.style.strokeDashoffset = L - b;
-    const done = scrollY > 40 && k > .985; cup.classList.toggle("up", done); ball.style.opacity = shade.style.opacity = done ? 0 : 1;
-    ball.setAttribute("transform", `translate(${p.x} ${p.y}) scale(${1 + up * .75})`);
-    shade.setAttribute("transform", `translate(${p.x + 6 + up * 30} ${p.y + 7 + up * 38}) scale(${1 + up * .4})`);
-  };
-  // Tap him wherever he turns up
-  const found = new Set(), lines = ["You found Guy.", "Same Guy.", "Now you know a Guy."];
-  svg.addEventListener("click", e => {
-    const g = e.target.closest(".goph"); if (!g) return;
-    found.add(g.dataset.g); svg.querySelector("#say")?.remove();
-    const t = lines[found.size - 1], b = g.getBoundingClientRect(), o = svg.getBoundingClientRect(), w = t.length * 9 + 36;
-    const phone = o.width <= 820 && g.dataset.g !== "cup", mid = b.left + b.width / 2 - o.left;
-    const x = Math.max(w / 2 + 8, Math.min(o.width - w / 2 - 8, phone ? mid + (mid < o.width / 2 ? 1 : -1) * (w / 2 + 34) : mid)), y = phone ? b.top - o.top + 24 : b.top - o.top - 34;
-    svg.insertAdjacentHTML("beforeend", `<g id="say"><path d="${phone ? "" : `M${mid - 9} ${y + 18}h18l-9 14z`}" fill="#fff"/><rect x="${x - w / 2}" y="${y - 22}" width="${w}" height="42" rx="9" fill="#fff"/><text x="${x}" y="${y + 6}" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="600" font-size="18" fill="#0B2545">${t}</text></g>`);
-    setTimeout(() => svg.querySelector("#say")?.remove(), 2600);
-  });
-  const tick = () => { if (!raf) raf = requestAnimationFrame(move); };
-  addEventListener("scroll", tick, { passive: true });
-  let last = ""; const size = new ResizeObserver(() => { const k = main.clientWidth + "x" + main.clientHeight; if (k !== last) { last = k; draw(); } });
-  draw(); size.observe(main); document.fonts?.ready.then(draw);
+  const peek = $(".peek"), hole = $(".hole"); let timer = 0;
+  const pop = () => { peek.classList.add("up"); setTimeout(() => peek.classList.remove("up"), 2400); };
+  new IntersectionObserver(([e]) => { clearInterval(timer); if (e.isIntersecting && !still) { setTimeout(pop, 2600); timer = setInterval(pop, 11000); } }, { threshold: .3 }).observe(tick);
+  peek.onclick = () => speak($(".tk"), "calc(100% - 100px)", "-140px");
+  let up = 0;
+  new IntersectionObserver(([e]) => { clearTimeout(up); if (e.isIntersecting) up = setTimeout(() => hole.classList.add("up"), still ? 0 : 1100); else hole.classList.remove("up"); }, { threshold: .4 }).observe(hole);
+  hole.onclick = e => { if (hole.classList.contains("up")) speak(hole, "50%", "33%"); };
 }
 </script>
 </body>
