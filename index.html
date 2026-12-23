@@ -116,7 +116,7 @@ footer a{margin-right:26px;display:inline-flex;min-height:44px;align-items:cente
   <div class="g"></div>
   <div><p class="lead">Golf for real estate agents. Talk shop, trade off-market opportunities and get to know people you'd actually want to do business with.</p>
   <div class="cta" style="margin-top:22px"><a class="btn" data-go href="https://buy.stripe.com/aFa8wI21v49U4Ld59g1sQ00">Reserve my spot</a><a class="txt" href="#next">Tuesday, February 2 at Talega</a></div>
-  <p class="note" data-note>$99 per player. Registration closes Friday, January 22.</p></div>
+  <p class="note" data-note>$99 per player. For active real estate agents only, and we check every signup. Registration closes Friday, January 22.</p></div>
 </section>
 
 <section id="why">
@@ -149,7 +149,7 @@ footer a{margin-right:26px;display:inline-flex;min-height:44px;align-items:cente
       <address>Talega Golf Club, 990 Avenida Talega, San Clemente, CA 92673. <a href="https://www.google.com/maps/search/?api=1&query=Talega+Golf+Club+990+Avenida+Talega+San+Clemente+CA+92673">Get directions</a></address></div>
     <div class="b"><ul>
       <li>18 holes and your cart</li><li>A drink ticket for after the round</li><li>Prizes for closest to the pin and for men's and women's long drive</li><li>Tee times starting around 10:00 (that's what we're aiming for)</li></ul>
-      <a class="btn" data-go href="https://buy.stripe.com/aFa8wI21v49U4Ld59g1sQ00">Reserve my spot</a><p class="note" data-note>$99 per player. Registration closes Friday, January 22.</p></div>
+      <a class="btn" data-go href="https://buy.stripe.com/aFa8wI21v49U4Ld59g1sQ00">Reserve my spot</a><p class="note" data-note>$99 per player. For active real estate agents only, and we check every signup. Registration closes Friday, January 22.</p></div>
   </div></div>
   <ul class="when">
     <li><h3>Through January 22</h3><p>Register and pay to hold your spot. You can cancel for a full refund, too.</p></li>
@@ -158,7 +158,7 @@ footer a{margin-right:26px;display:inline-flex;min-height:44px;align-items:cente
 </section>
 
 <section id="faq"><h2>Golf is hard. This isn't.</h2><div>
-  <details open><summary>Who can play?</summary><p>Active, licensed real estate agents.</p></details>
+  <details open><summary>Who can play?</summary><p>Active, licensed real estate agents. We check every signup, and your spot is confirmed once we do. If you're not eligible, we'll refund you.</p></details>
   <details><summary>What if I'm not very good?</summary><p>You'll be fine. It's a team format, we try to balance the groups, and your worst holes usually won't count. Heck, we even had someone come out once who had never held a golf club. True story.</p></details>
   <details><summary>Do I need a handicap?</summary><p>No. When you register we ask for your usual score, and a guess is fine.</p></details>
   <details><summary>Is there a membership?</summary><p>No. You just pay for the events you play in.</p></details>
@@ -171,7 +171,7 @@ footer a{margin-right:26px;display:inline-flex;min-height:44px;align-items:cente
   <button class="hole" aria-label="A golf hole" tabindex="-1"><img src="cup.webp" alt="" loading="lazy"><img class="guy" src="guy.webp" alt="" loading="lazy"></button>
   <div class="t"><h2><span>We work hard.</span> <span>We network hard.</span> <span>Golf is hard.</span></h2>
   <div class="cta"><a class="btn" data-go href="https://buy.stripe.com/aFa8wI21v49U4Ld59g1sQ00">Reserve my spot</a><a class="txt" href="https://www.facebook.com/groups/realestategolf">Join the Facebook group</a></div>
-  <p class="note" data-note>$99 per player. Registration closes Friday, January 22.</p></div>
+  <p class="note" data-note>$99 per player. For active real estate agents only, and we check every signup. Registration closes Friday, January 22.</p></div>
 </section>
 </main>
 <footer><span><a href="https://www.facebook.com/groups/realestategolf">Facebook group</a><a href="https://www.instagram.com/realestategolfnetwork/">Instagram</a><a href="mailto:hello@realestategolfnetwork.com">hello@realestategolfnetwork.com</a></span><small>Real Estate Golf Network</small></footer>
@@ -187,7 +187,7 @@ footer a{margin-right:26px;display:inline-flex;min-height:44px;align-items:cente
     "&details=" + encodeURIComponent("Register at realestategolfnetwork.com. Exact tee times to come.");
   const now = new Date();
   const [label, href, note] = now < OPENS ? ["Save the date", CAL, "Registration opens soon."]
-    : now < CLOSES ? ["Reserve my spot", PAY, "$99 per player. Registration closes Friday, January 22."]
+    : now < CLOSES ? ["Reserve my spot", PAY, "$99 per player. For active real estate agents only, and we check every signup. Registration closes Friday, January 22."]
     : ["Join the Facebook group", GROUP, "Registration is closed. The next event gets posted in the group."];
   document.querySelectorAll("[data-go]").forEach(a => { a.textContent = label; a.href = href; });
   document.querySelectorAll("[data-note]").forEach(n => n.textContent = note);
